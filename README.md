@@ -1,6 +1,6 @@
 # k-ecosystem-naming
 
-K1983 · 包命名冲突检查 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K1983 · 包命名冲突检查 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 K 生态包命名规范与冲突检查器，校验 k-<track>-<key> 小写字母/连字符格式并禁止与已有包名冲突覆盖。
 
@@ -11,7 +11,7 @@ K 生态包命名规范与冲突检查器，校验 k-<track>-<key> 小写字母/
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import ecosystem_naming;`：
 
 ```sh
-k add kense-labs/k-ecosystem-naming --version "^0.1.0"
+k add kense-labs/k-ecosystem-naming --version "^0.1.1"
 k lock
 k audit
 ```
