@@ -1,0 +1,8 @@
+{
+  "scope": "K 生态包命名规范与冲突检查器，校验 k-<track>-<key> 小写字母/连字符格式并禁止与已有包名冲突覆盖。",
+  "domain": "合法命名、非法大写/前缀与命名冲突共 16 组包名检查验证。",
+  "mutant": [
+    "    if name == existing_a || name == existing_b {",
+    "    if name == existing_a {"
+  ]
+}
