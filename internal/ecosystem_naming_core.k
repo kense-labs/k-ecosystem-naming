@@ -1,4 +1,4 @@
-namespace core;
+namespace ecosystem_naming_core;
 
 import std;
 

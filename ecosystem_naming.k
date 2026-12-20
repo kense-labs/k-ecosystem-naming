@@ -1,7 +1,7 @@
 namespace ecosystem_naming;
 
 import std;
-import .internal.core;
+import .internal.ecosystem_naming_core;
 
 struct NameCheck {
     ok:     bool = false,
@@ -16,7 +16,7 @@ fn naming_diagnostic(rc: i64) -> const u8[:] {
 }
 
 fn check_name(name: const u8[:], existing_a: const u8[:], existing_b: const u8[:]) -> NameCheck {
-    if !core::valid_pkg_chars(name) {
+    if !ecosystem_naming_core::valid_pkg_chars(name) {
         return NameCheck { ok: false, rc: 1, .. };
     }
     if name == existing_a || name == existing_b {
