@@ -2,7 +2,7 @@ namespace ecosystem_naming_core;
 
 import std;
 
-fn valid_pkg_chars(s: const u8[:]) -> bool {
+inline fn valid_pkg_chars(s: const u8[:]) -> bool {
     if s.len < 5 || s[0] != 107 || s[1] != 45 { return false; } // must start with "k-"
     var dashes: i64 = 0;
     for i in 0..s.len {
